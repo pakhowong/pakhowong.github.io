@@ -1,5 +1,65 @@
 [
   {
+    "name": "Manama",
+    "lat": 26.2235,
+    "lng": 50.5876,
+    "country": "Bahrain"
+  },
+  {
+    "name": "Kuwait City",
+    "lat": 29.3759,
+    "lng": 47.9774,
+    "country": "Kuwait"
+  },
+  {
+    "name": "Sharjah",
+    "lat": 25.3463,
+    "lng": 55.4209,
+    "country": "United Arab Emirates"
+  },
+  {
+    "name": "Malaga",
+    "lat": 36.7213,
+    "lng": -4.4214,
+    "country": "Spain"
+  },
+  {
+    "name": "Rabat",
+    "lat": 34.0209,
+    "lng": -6.8416,
+    "country": "Morocco"
+  },
+  {
+    "name": "Casablanca",
+    "lat": 33.5731,
+    "lng": -7.5898,
+    "country": "Morocco"
+  },
+  {
+    "name": "Marrakesh",
+    "lat": 31.6295,
+    "lng": -7.9811,
+    "country": "Morocco"
+  },
+  {
+    "name": "Fes",
+    "lat": 34.0331,
+    "lng": -5.0003,
+    "country": "Morocco"
+  },
+  {
+    "name": "Tunis",
+    "lat": 36.8065,
+    "lng": 10.1815,
+    "country": "Tunisia"
+  },
+  {
+    "name": "Algiers",
+    "lat": 36.7538,
+    "lng": 3.0588,
+    "country": "Algeria"
+  },
+  {
     "name": "Fujikawaguchiko",
     "lat": 35.4973,
     "lng": 138.7550,
