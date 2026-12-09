@@ -9,7 +9,7 @@
   },
   {
     "country": "Algeria",
-    "visited": false
+    "visited": true
   },
   {
     "country": "Andorra",
@@ -49,7 +49,7 @@
   },
   {
     "country": "Bahrain",
-    "visited": false
+    "visited": true
   },
   {
     "country": "Bangladesh",
@@ -357,7 +357,7 @@
   },
   {
     "country": "Kuwait",
-    "visited": false
+    "visited": true
   },
   {
     "country": "Kyrgyzstan",
@@ -461,7 +461,7 @@
   },
   {
     "country": "Morocco",
-    "visited": false
+    "visited": true
   },
   {
     "country": "Mozambique",
@@ -709,7 +709,7 @@
   },
   {
     "country": "Tunisia",
-    "visited": false
+    "visited": true
   },
   {
     "country": "Turkey",
